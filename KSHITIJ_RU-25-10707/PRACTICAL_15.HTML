@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2 id="title">Original Heading</h2>
+<button onclick="changeText()">Change Text</button>
+
+<script>
+function changeText() {
+    document.getElementById("title").innerHTML = "Text changed using getElementById()";
+}
+</script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<p class="message">Hello User!</p>
+<button onclick="updateMessage()">Update Message</button>
+
+<script>
+function updateMessage() {
+    document.querySelector(".message").innerHTML = "Updated using querySelector()";
+}
+</script>
+
+</body>
+</html>
+<html>
+<body>
+
+<div id="box">This is a box.</div>
+<button onclick="addContent()">Add Content</button>
+
+<script>
+function addContent() {
+    document.getElementById("box").innerHTML += "<p>New paragraph added with innerHTML.</p>";
+}
+</script>
+
+</body>
+</html>
